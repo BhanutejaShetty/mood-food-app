@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Based Food Suggestor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🍽️ Mood → Food Machine 🤪</h1>
+    <p class="subtitle">Tell me your mood, I’ll tell you what to eat 😋</p>
+
+    <div class="moods">
+        <button onclick="suggestFood('sad')">😢 Sad</button>
+        <button onclick="suggestFood('angry')">😡 Angry</button>
+        <button onclick="suggestFood('happy')">😄 Happy</button>
+        <button onclick="suggestFood('lazy')">😴 Lazy</button>
+        <button onclick="suggestFood('party')">🥳 Party</button>
+        <button onclick="suggestFood('sick')">🤒 Sick</button>
+    </div>
+
+    <div class="result">
+        <img id="foodImage" onclick="nextFood()">
+        <h2 id="food"></h2>
+        <p id="reason"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
